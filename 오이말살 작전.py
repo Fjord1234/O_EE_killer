@@ -1,3 +1,4 @@
+# 오이 뽑아서 돈 모으세요
 import pygame
 import sys
 import random
